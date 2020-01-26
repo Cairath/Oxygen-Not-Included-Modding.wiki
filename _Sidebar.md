@@ -1,5 +1,6 @@
 Table of Contents
 
+- [Home](Home)
 - [Introduction](Introduction)
   * [Prerequisites](Introduction#prerequisites)
   * [Modding Ethics](Introduction#modding-ethics)
