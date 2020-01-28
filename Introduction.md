@@ -12,9 +12,11 @@ The guide will focus on creating a mod that modifies the game logic, i.e. not ju
 
 <a name="prerequisites"></a>
 ## Prerequisites
-* Windows OS - .NET Framework 3.5 used by the game is not supported on other operation systems. Workarounds exist but will not be covered in this guide and there are not many people modding on other systems to get help from.
 * At least basic knowledge of C# (you *will* be required to read up on more advanced concepts, depending on the depth of your mod). **We will not teach you C#, that one is on you.**
 * Understanding of [Harmony](https://github.com/pardeike/Harmony) - the library we use for patching game methods. **Reading and understanding [Harmony documentation](https://harmony.pardeike.net/articles/patching.html) is absolutely mandatory before proceeding.**
+* A working development environment. This can be either Windows, Linux, or MacOS (under certain conditions). **If you opt for a non-Windows platform, help may be limited.**
+  * Windows: You will need Visual Studio and .NET Framework 4.0, which used by the game and will need to be installed either via Visual Studio or manually.
+  * Linux/MacOS: `dotnetcore` must be installed and an editor capable of working with MSBuild and C# is required (such as Visual Studio Code). You will also need the reference assemblies for .NET Framework 4.0, which are available on [nuget here](https://www.nuget.org/packages/Microsoft.NETFramework.ReferenceAssemblies.net40/).
 
   
 <a name="modding-ethics"></a>
@@ -45,6 +47,8 @@ Below you will find links to the required tools. All tools not marked as optiona
 ***Download link:*** https://visualstudio.microsoft.com/vs/  
 This will be your primary tool for editing C# and browsing game code.  
 *Installation instructions will be presented in the next chapter of this guide.*
+
+Non-Windows platforms will need to use an alternative, but this will not be covered in this guide.
 
 <a name="downloads-dotpeek"></a>
 ### dotPeek
@@ -228,7 +232,9 @@ In `%USERPROFILE%\Documents\Klei\OxygenNotIncluded\mods` there are three folders
 * `\Steam` - mods to which you subscribe on Steam are automatically downloaded there. Mods will be auto-disabled upon a mod crash (of any mod).
 * `\Local` - locally installed mods, otherwise behaves as `\Steam`. 
 
-(Linux: `~/.config/unity3d/Klei/OxygenNotIncluded/mods`, Mac: *you've made a bad life decision, figure it out*)
+On other platforms, you can find the directories here:
+* Linux: `~/.config/unity3d/Klei/OxygenNotIncluded/mods`
+* Mac: *you've made a bad life decision, you'll figure it out*
 
 Each mod should have its own separate folder, so for example your `ExampleMod` path would look like this:
 `...\Klei\OxygenNotIncluded\mods\Dev\ExampleMod\ExampleMod.dll`. Once you've confirmed the file is in the correct place, you can launch the game and click the `MODS` button. Find your mod on the list, enable it then allow the game to restart.
