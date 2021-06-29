@@ -4,9 +4,8 @@
 
 <a name="local-install"></a>
 ## Local Install
-Mods can be installed locally should the mod not be available on Steam, you want a specific version, Steam is refusing to serve the correct version, or really any other reason. Simply copy the entire folder containing the `.dll` (**not** as a zip or other archive) into the `mods\Local` folder within the game's files, creating it if it does not exist. The mod's name in-game will be the name of the folder, verbatim.
-
-Other than mentioned above, the mod will function identally to one installed via Steam. If you want your mod to behave different upon a crash, see the development section for more info on the `mods\Dev` folder.
+Mods can be installed locally should the mod not be available on Steam, you want a specific version, Steam is refusing to serve the correct version, or really any other reason. Simply copy the entire folder containing the mod's `.dll` (**not** as a zip or other archive), `mod.yaml` and `mod_info.yaml` (and other files the mod can contain, like graphical assets) into the `%USERPROFILE%\Documents\Klei\OxygenNotIncluded\mods\Local` folder within the game's files. Create the `Local` folder if it does not exist.
+The mod's name in-game will be taken from the `title` property in the `mod.yaml` file, or the name of the folder, verbatim, if the `title` property is not defined. Otherwise, the mod will function identically as if it was installed via Steam.
 
 <a name="local-install-sharing-local-mods"></a>
 ### Sharing Local Mods
@@ -23,12 +22,12 @@ You will find the uploader in your Steam library under the name of `Oxygen Not I
 <a name="publishing-to-steam-using-the-mod-uploader-uploading-the-mod"></a>
 ### Uploading the mod
 The uploader tool lets you add and modify your existing mods. You need to prepare: 
-* Mod files (follow instructions from the chapter above: the folder containing the `.dll`, not zipped)
+* Mod files (follow instructions from the chapter above: the folder containing the `.dll`, not zipped. Only the mod files! No files belonging to the game!)
 * Official mod name (how you name the mod on Steam is how the players will see it in-game)
 * Mod description ([using Steam formatting](https://steamcommunity.com/comment/Announcement/formattinghelp))
 * A thumbnail image
   
-After filling all the fields, choose applicable tags and hit `Publish!`. Keep in mind, the tool is not perfect and sometimes throws a moody fit - keep a backup of your lenghty description in notepad to avoid excessive frustration.
+After filling all the fields, choose applicable tags (especially the compatibility tags: **Base Game** and/or **Spaced Out!**) and hit `Publish!`. Keep in mind, the tool is not perfect and sometimes throws a moody fit - keep a backup of your lenghty description in notepad to avoid excessive frustration.
 
 <a name="publishing-to-steam-using-the-mod-uploader-making-the-mod-public"></a>
 ### Making the mod public
