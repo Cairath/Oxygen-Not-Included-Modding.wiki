@@ -17,6 +17,15 @@ Table of Contents
 - [Publishing](Publishing)
   * [Local Install](Publishing#local-install)
   * [Publishing to Steam using the Mod Uploader](Publishing#publishing-to-steam-using-the-mod-uploader)
+#### **Assets**
+- [Animations](Animations)
+  * [Tools You Will Need](Animations#tools-you-will-need)
+  * [Klei Animation Files](Animations#klei-animation-files)
+  * [Kanim Format](Animations#kanim-format)
+  * [Converting Kanim to Spriter SCML](Animations#converting-kanim-to-spriter-scml)
+  * [Kanim Concepts in Spriter](Animations#kanim-concepts-in-spriter)
+  * [Converting Spriter SCML to Kanim](Animations#converting-spriter-scml-to-kanim)
+  * [Adding Animations to a Mod](Animations#adding-animations-to-a-mod)
 #### **Miscellaneous**
 - [Modding API Changes](Modding-API-Changes)
   * [Changelog](Modding-API-Changes#changelog)
